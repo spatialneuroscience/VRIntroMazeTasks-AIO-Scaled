@@ -1,0 +1,16 @@
+{
+  "source": "Unity",
+  "applications": [
+    {
+      "app_key": "application.generated.unity.tl_vrintroductiontask.exe",
+      "launch_type": "url",
+      "url": "steam://launch/",
+      "action_manifest_path": "C:\\Users\\localadmin\\Desktop\\RML Study\\RML Modified VR Intro Task Unity Editor Project\\TL_VRIntroductionTask\\actions.json",
+      "strings": {
+        "en_us": {
+          "name": "TL_VRIntroductionTask [Testing]"
+        }
+      }
+    }
+  ]
+}

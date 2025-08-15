@@ -1,0 +1,43 @@
+TrialID,SceneID,StartObject,TargetObject,Start_X,Start_Y,StartFacing
+1,3,clock,guitar,-0.7,1,90
+2,4,clock,lamp post,-0.7,1,90
+3,5,clock,space shuttle,-0.7,1,90
+4,6,clock,snowman,-0.7,1,90
+5,7,clock,umbrella,-0.7,1,90
+6,8,clock,chair,-0.7,1,90
+7,9,chair,clock,-2.7,2.7,180
+8,10,chair,guitar,-2.7,2.7,180
+9,11,chair,lamp post,-2.7,2.7,180
+10,12,chair,snowman,-2.7,2.7,180
+11,13,chair,space shuttle,-2.7,2.7,180
+12,14,chair,umbrella,-2.7,2.7,180
+13,15,guitar,chair,-2.7,0,0
+14,16,guitar,clock,-2.7,0,0
+15,17,guitar,lamp post,-2.7,0,0
+16,18,guitar,snowman,-2.7,0,0
+17,19,guitar,space shuttle,-2.7,0,0
+18,20,guitar,umbrella,-2.7,0,0
+19,21,lamp post,chair,1.2,2.7,180
+20,22,lamp post,clock,1.2,2.7,180
+21,23,lamp post,guitar,1.2,2.7,180
+22,24,lamp post,snowman,1.2,2.7,180
+23,25,lamp post,space shuttle,1.2,2.7,180
+24,26,lamp post,umbrella,1.2,2.7,180
+25,27,snowman,chair,2.7,-2.7,0
+26,28,snowman,clock,2.7,-2.7,0
+27,29,snowman,guitar,2.7,-2.7,0
+28,30,snowman,lamp post,2.7,-2.7,0
+29,31,snowman,space shuttle,2.7,-2.7,0
+30,32,snowman,umbrella,2.7,-2.7,0
+31,33,space shuttle,chair,0,-2.7,0
+32,34,space shuttle,clock,0,-2.7,0
+33,35,space shuttle,guitar,0,-2.7,0
+34,36,space shuttle,lamp post,0,-2.7,0
+35,37,space shuttle,snowman,0,-2.7,0
+36,38,space shuttle,umbrella,0,-2.7,0
+37,39,umbrella,chair,-2.7,-3,90
+38,40,umbrella,clock,-2.7,-3,90
+39,41,umbrella,guitar,-2.7,-3,90
+40,42,umbrella,lamp post,-2.7,-3,90
+41,43,umbrella,snowman,-2.7,-3,90
+42,44,umbrella,space shuttle,-2.7,-3,90
